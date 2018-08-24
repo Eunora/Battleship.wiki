@@ -1,4 +1,4 @@
-## This is the list of bugs that currently exist in the VB Battleship codebase
+## VB Codebase Bugs
 <html>
 <table>
 <tr>
