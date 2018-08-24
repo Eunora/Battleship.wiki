@@ -1,6 +1,3 @@
-!!! Not 100% TRUE !!!
-Here are some tool that I found on website which might help us to solve this problem.
-
 ***
 ## 1. SharpDevelop
 * Freeware 
