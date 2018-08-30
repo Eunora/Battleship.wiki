@@ -23,14 +23,14 @@
 <p>/images/explosion.png - contains frames of explosion animation as tiles</p>
 <p>/images/fdFile.png - image of a file</p>
 <p>/images/fdFolder.png - image of a folder</p>
-<p>/images/FileDialog_Active.png - ????????</p>
-<p>/images/FileDialog_Background.png - ????????</p>
-<p>/images/FileDialog_Inactive.png - ????????</p>
-<p>/images/FileDialog_Scroll.png - ????????</p>
-<p>/images/FileDialog_ScrollSmall.png - ????????</p>
+<p>/images/FileDialog_Active.png - for file dialog</p>
+<p>/images/FileDialog_Background.png - background for file dialog</p>
+<p>/images/FileDialog_Inactive.png - for file dialog</p>
+<p>/images/FileDialog_Scroll.png - scroll bar for file dialog</p>
+<p>/images/FileDialog_ScrollSmall.png - small scroll bar for file dialog</p>
 <p>/images/loader_empty.png - empty loading bar</p>
 <p>/images/loader_full.png - full loading bar</p>
 <p>/images/main_page.jpg - background of main menu</p>
-<p>/images/</p>
+<p></p>
 <p></p>
 </html>
